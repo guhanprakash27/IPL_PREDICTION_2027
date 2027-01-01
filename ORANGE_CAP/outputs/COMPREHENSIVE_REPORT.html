@@ -1,0 +1,354 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>IPL 2027 Orange Cap Prediction — Comprehensive Report (Results, Cricket Insights &amp; Plain-English Guide to the ML/CS Nuances)</title><style>
+@page {
+    size: A4;
+    margin: 15mm 13mm 17mm 13mm;
+    @bottom-center {
+        content: "IPL 2027 Orange Cap Prediction — Page " counter(page) " of " counter(pages);
+        font-family: 'Segoe UI', Arial, sans-serif;
+        font-size: 7.5pt;
+        color: #6B7C93;
+    }
+}
+@page :first {
+    margin-top: 12mm;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    font-size: 9.2pt;
+    line-height: 1.5;
+    color: #1F2D3D;
+    margin: 0;
+    padding: 0;
+    background: #FFFFFF;
+}
+
+.cover-banner {
+    background: linear-gradient(135deg, #1B2A4A 0%, #263E6C 62%, #FF6B00 100%);
+    color: #FFFFFF;
+    padding: 22px 24px 18px 24px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    border-bottom: 4px solid #F2B705;
+}
+.cover-eyebrow {
+    font-size: 7.6pt;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    color: #FFD09E;
+    margin-bottom: 6px;
+}
+.cover-banner h1 {
+    font-size: 19pt;
+    line-height: 1.22;
+    margin: 0 0 12px 0;
+    color: #FFFFFF;
+    font-weight: 800;
+}
+.cover-meta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 18px;
+    font-size: 8.2pt;
+    color: #EDF2F8;
+    border-top: 1px solid rgba(255,255,255,0.28);
+    padding-top: 9px;
+}
+.cover-meta code {
+    background: rgba(255,255,255,0.18);
+    color: #FFFFFF;
+    border: none;
+    padding: 1px 4px;
+    font-size: 7.6pt;
+}
+
+h2 {
+    font-size: 13pt;
+    font-weight: 800;
+    color: #1B2A4A;
+    border-left: 4.5px solid #FF6B00;
+    padding: 3px 0 3px 10px;
+    margin: 18px 0 8px 0;
+    background: #FFF7F1;
+    border-radius: 0 4px 4px 0;
+    page-break-after: avoid;
+    break-after: avoid;
+}
+h3 {
+    font-size: 10.2pt;
+    font-weight: 700;
+    color: #C44D00;
+    margin: 12px 0 5px 0;
+    page-break-after: avoid;
+    break-after: avoid;
+}
+p {
+    margin: 5px 0 7px 0;
+}
+hr {
+    border: none;
+    border-top: 1px solid #E1E7EF;
+    margin: 13px 0;
+}
+a {
+    color: #1F5FAD;
+    text-decoration: none;
+}
+code {
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 8.1pt;
+    background: #F1F4F8;
+    color: #B44200;
+    padding: 1px 4px;
+    border-radius: 3px;
+    border: 1px solid #E2E8F0;
+}
+pre {
+    background: #1B2A4A;
+    color: #F4F7FA;
+    padding: 11px 14px;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-size: 8.3pt;
+    line-height: 1.48;
+    margin: 8px 0 11px 0;
+    border-left: 4px solid #FF6B00;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+pre code {
+    background: transparent;
+    color: #F4F7FA;
+    border: none;
+    padding: 0;
+    font-size: 8.2pt;
+}
+
+.callout {
+    background: #FFF6EE;
+    border-left: 4px solid #FF6B00;
+    border-radius: 0 6px 6px 0;
+    padding: 8px 12px;
+    margin: 8px 0 11px 0;
+    font-size: 8.6pt;
+    color: #3B2818;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+ul, ol {
+    margin: 4px 0 8px 0;
+    padding-left: 19px;
+}
+li {
+    margin-bottom: 3.5px;
+}
+.sub-list {
+    margin: 2px 0 2px 0;
+    padding-left: 16px;
+}
+
+.table-wrap {
+    margin: 8px 0 12px 0;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7.7pt;
+    line-height: 1.32;
+}
+.data-table.wide-table {
+    font-size: 6.9pt;
+    line-height: 1.25;
+}
+.data-table th {
+    background: #1B2A4A;
+    color: #FFFFFF;
+    font-weight: 700;
+    padding: 5px 5.5px;
+    border: 1px solid #1B2A4A;
+    white-space: nowrap;
+}
+.data-table.wide-table th {
+    padding: 4px 3.5px;
+}
+.data-table td {
+    padding: 4px 5.5px;
+    border-bottom: 1px solid #DFE5EC;
+    border-left: 1px solid #EEF2F6;
+    border-right: 1px solid #EEF2F6;
+    vertical-align: top;
+}
+.data-table.wide-table td {
+    padding: 3px 3.5px;
+}
+.data-table tbody tr:nth-child(even) {
+    background: #F8FAFC;
+}
+.data-table tbody tr:last-child td {
+    border-bottom: 2px solid #1B2A4A;
+}
+
+.chart-card {
+    margin: 10px 0 13px 0;
+    padding: 7px 8px 6px 8px;
+    border: 1px solid #DCE3EC;
+    border-radius: 7px;
+    background: #FAFBFD;
+    text-align: center;
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+.chart-card img {
+    max-width: 100%;
+    max-height: 108mm;
+    width: auto;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 3px;
+}
+.chart-card figcaption {
+    margin-top: 4px;
+    font-size: 7.5pt;
+    font-style: italic;
+    color: #54657A;
+}
+
+/* Keep small trailing sections readable */
+#table-of-contents + ol {
+    column-count: 2;
+    column-gap: 24px;
+    font-size: 8.6pt;
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    padding: 8px 16px 8px 28px;
+}
+#table-of-contents + ol li {
+    margin-bottom: 2px;
+}
+</style></head><body><div class="cover-banner"><div class="cover-eyebrow">CRICKET ANALYTICS &amp; MACHINE LEARNING PROJECT</div><h1>IPL 2027 Orange Cap Prediction — Comprehensive Report (Results, Cricket Insights &amp; Plain-English Guide to the ML/CS Nuances)</h1>
+<div class="cover-meta"><div><strong>Prepared on:</strong> December 27, 2026 (after the December 16, 2026 IPL 2027 Mini-Auction)</div><div><strong>Model:</strong> Multiple Linear Regression (<code>Selected Cricket MLR</code>, 7 features)</div><div><strong>Historical Data:</strong> 19 IPL Seasons (2008–2026) — <strong>1,243 matches</strong> and <strong>295,732 ball-by-ball deliveries</strong></div><div><strong>Codebase:</strong> Reproduce every table and chart anytime with <code>.\.venv\Scripts\python.exe run_all.py</code></div></div></div>
+<blockquote class="callout"><strong>Plain-English Disclaimer:</strong> Everything below for <strong>IPL 2027</strong> is a <em>statistical forecast</em> built only from information available before the season starts — <strong>not</strong> a guaranteed outcome. Cricket is unpredictable; injuries, team strategies, pitch changes, and breakout youngsters can flip any single season.</blockquote>
+<hr>
+<h2 id="table-of-contents" class="section-heading">Table of Contents</h2>
+<ol><li><a href="#1-executive-summary--the-short-answer">Executive Summary — The Short Answer</a></li><li><a href="#2-what-we-discovered-about-19-years-of-ipl-cricket-20082026">What We Discovered About 19 Years of IPL Cricket (2008–2026)</a></li><li><a href="#3-who-actually-wins-the-orange-cap-patterns--surprises">Who Actually Wins the Orange Cap? (Patterns &amp; Surprises)</a></li><li><a href="#4-recent-form-landscape-20222026">Recent Form Landscape (2022–2026)</a></li><li><a href="#5-how-our-prediction-formula-works-no-math-phd-required">How Our Prediction Formula Works (No Math PhD Required)</a></li><li><a href="#6-how-well-did-the-model-perform-in-historical-blind-tests">How Well Did the Model Perform in Historical &quot;Blind Tests&quot;?</a></li><li><a href="#7-ipl-2027-orange-cap-predictions--breakdown">IPL 2027 Orange Cap Predictions &amp; Breakdown</a></li><li><a href="#8-the-machine-learning-nuances--explained-for-everyone">The Machine Learning Nuances — Explained for Everyone</a></li><li><a href="#9-the-computer-science--data-engineering-nuances--explained-simply">The Computer Science &amp; Data Engineering Nuances — Explained Simply</a></li><li><a href="#10-honest-limitations--what-could-beat-our-prediction">Honest Limitations &amp; What Could Beat Our Prediction</a></li><li><a href="#11-plain-english-glossary">Plain-English Glossary</a></li></ol>
+<hr>
+<h2 id="1-executive-summary-the-short-answer" class="section-heading">1. Executive Summary — The Short Answer</h2>
+<p>If you only read one minute of this report, read this:</p>
+<ul><li><strong>Top Predicted Orange Cap Winner for IPL 2027:</strong> <strong>B Sai Sudharsan (Gujarat Titans)</strong> — <strong>547.4 predicted runs</strong></li><li><strong>Close Co-Favourites (a razor-thin top tier):</strong><ul class="sub-list"><li><strong>#2 Virat Kohli (Royal Challengers Bengaluru)</strong> — <strong>538.7 runs</strong> <em>(just 8.7 runs behind!)</em></li><li><strong>#3 Shubman Gill (Gujarat Titans)</strong> — <strong>511.6 runs</strong> <em>(35.8 runs behind #1)</em></li></ul></li><li><strong>Why it&#x27;s NOT a lock:</strong> In historical blind tests across 2022–2026, an individual batter&#x27;s actual season total lands within about <strong>±98 runs</strong> on average (and typical wider swings of <strong>±134 runs</strong>). Because only <strong>8.7 runs</strong> separate Sudharsan and Kohli, they are essentially in a <strong>photo finish</strong> entering IPL 2027.</li><li><strong>Most fascinating surprise:</strong> <strong>Vaibhav Suryavanshi (Rajasthan Royals)</strong> won the <strong>2026 Orange Cap</strong> with <strong>776 runs</strong> at a mind-blowing <strong>237.3 strike rate</strong> and <strong>72 sixes</strong> — yet our model ranks him <strong>#5 (478.5 runs)</strong> for 2027. Why? Because the model values <em>multi-season repeatability</em> over one explosive season, and historically, batters who score <strong>88% of their runs from boundaries</strong> see some natural cooling off the next year (more on this in Section 8!).</li><li><strong>How reliable is our model?</strong> On blind chronological tests across 2022–2026:<ul class="sub-list"><li><strong>Explains ~50% (<code>R² = 0.496</code>)</strong> of the variation in how many runs every player scores the following year — using <em>only</em> pre-season stats.</li><li>Gets <strong>5 out of the actual Top 10</strong> run-scorers right on average every season (vs only <strong>3.4/10</strong> if you just guessed based on last year&#x27;s runs).</li><li>In our <strong>2026 blind test</strong> (using only ≤2025 data), our model&#x27;s <strong>#1, #2, and #3 picks finished #4, #2, and #3 in real life</strong> (Kohli, Gill, and Sudharsan)!</li></ul></li></ul>
+<figure class="chart-card"><img src="file:///C:/Users/hp/Desktop/HANISH/ORANGE_CAP/outputs/charts/09_ipl_2027_top10_predictions.png" alt="IPL 2027 Top 10 Predictions"><figcaption>IPL 2027 Top 10 Predictions</figcaption></figure>
+<hr>
+<h2 id="2-what-we-discovered-about-19-years-of-ipl-cricket-20082026" class="section-heading">2. What We Discovered About 19 Years of IPL Cricket (2008–2026)</h2>
+<h3 id="a-the-game-got-dramatically-higher-scoring">A. The Game Got Dramatically Higher-Scoring</h3>
+<p>Before predicting anyone&#x27;s future runs, we checked whether IPL cricket today is even the same game it was in 2008–2022. <strong>It isn&#x27;t.</strong></p>
+<div class="table-wrap"><table class="data-table"><thead><tr><th style="text-align:left">Era</th><th style="text-align:right">Avg Total Runs / Match (Both Teams)</th><th style="text-align:right">Avg Runs / Team Innings</th><th style="text-align:right">League Strike Rate</th><th style="text-align:right">Boundary Run Share</th><th style="text-align:right">Sixes / Match</th><th style="text-align:right">Dot Ball %</th></tr></thead><tbody><tr><td style="text-align:left"><strong>2008–2022</strong> (15 seasons)</td><td style="text-align:right"><strong>311.7</strong></td><td style="text-align:right">155.8</td><td style="text-align:right"><strong>128.5</strong></td><td style="text-align:right">59.0%</td><td style="text-align:right">11.4</td><td style="text-align:right">38.2%</td></tr><tr><td style="text-align:left"><strong>2023–2026</strong> (4 seasons)</td><td style="text-align:right"><strong>360.5</strong></td><td style="text-align:right">180.3</td><td style="text-align:right"><strong>150.3</strong></td><td style="text-align:right">66.0%</td><td style="text-align:right">17.4</td><td style="text-align:right">34.6%</td></tr><tr><td style="text-align:left"><strong>Change</strong></td><td style="text-align:right"><strong>+48.8 runs (+15.7%)</strong></td><td style="text-align:right"><strong>+24.4 runs</strong></td><td style="text-align:right"><strong>+21.8 SR</strong></td><td style="text-align:right"><strong>+7.0%</strong></td><td style="text-align:right"><strong>+6.0 sixes/match</strong></td><td style="text-align:right"><strong>−3.6%</strong></td></tr></tbody></table></div>
+<p>And 2026 was the <strong>highest-scoring season in IPL history</strong>:</p>
+<ul><li><strong>370.9 runs per match</strong> (compare that to <strong>286.3</strong> in 2009!)</li><li><strong>156.3 league strike rate</strong> (up from <strong>116.6</strong> in 2009!)</li><li><strong>19.3 sixes per match</strong> (more than <strong>double</strong> 2009&#x27;s 8.9 and 2011&#x27;s 8.8!)</li><li><strong>68.4%</strong> of all bat runs now come from 4s and 6s!</li></ul>
+<p><strong>Why this matters:</strong> A player scoring 550 runs in 2009 was having a legendary season; in 2026, 550 runs barely cracks the Top 10! That&#x27;s why our ML model includes the <strong>league&#x27;s scoring environment</strong> (<code>env_avg_runs_match</code>) from the prior year.</p>
+<figure class="chart-card"><img src="file:///C:/Users/hp/Desktop/HANISH/ORANGE_CAP/outputs/charts/02_era_scoring_evolution.png" alt="Era Scoring Evolution"><figcaption>Era Scoring Evolution</figcaption></figure>
+<h3 id="b-all-time-ipl-run-scoring-giants-20082026">B. All-Time IPL Run-Scoring Giants (2008–2026)</h3>
+<div class="table-wrap"><table class="data-table wide-table"><thead><tr><th style="text-align:right">Rank</th><th style="text-align:left">Player</th><th style="text-align:right">Seasons</th><th style="text-align:right">Innings</th><th style="text-align:right">Total Runs</th><th style="text-align:right">Runs / Inn</th><th style="text-align:right">Strike Rate</th><th style="text-align:right">50s</th><th style="text-align:right">100s</th><th style="text-align:right">Orange Caps</th></tr></thead><tbody><tr><td style="text-align:right">1</td><td style="text-align:left"><strong>V Kohli</strong></td><td style="text-align:right">19</td><td style="text-align:right">275</td><td style="text-align:right"><strong>9,336</strong></td><td style="text-align:right">33.9</td><td style="text-align:right">134.8</td><td style="text-align:right">68</td><td style="text-align:right">9</td><td style="text-align:right">2</td></tr><tr><td style="text-align:right">2</td><td style="text-align:left">RG Sharma</td><td style="text-align:right">19</td><td style="text-align:right">275</td><td style="text-align:right">7,329</td><td style="text-align:right">26.7</td><td style="text-align:right">132.9</td><td style="text-align:right">49</td><td style="text-align:right">2</td><td style="text-align:right">0</td></tr><tr><td style="text-align:right">3</td><td style="text-align:left">S Dhawan</td><td style="text-align:right">17</td><td style="text-align:right">221</td><td style="text-align:right">6,769</td><td style="text-align:right">30.6</td><td style="text-align:right">127.1</td><td style="text-align:right">51</td><td style="text-align:right">2</td><td style="text-align:right">0</td></tr><tr><td style="text-align:right">4</td><td style="text-align:left">DA Warner</td><td style="text-align:right">15</td><td style="text-align:right">184</td><td style="text-align:right">6,565</td><td style="text-align:right">35.7</td><td style="text-align:right">139.8</td><td style="text-align:right">62</td><td style="text-align:right">4</td><td style="text-align:right"><strong>3</strong></td></tr><tr><td style="text-align:right">5</td><td style="text-align:left">KL Rahul</td><td style="text-align:right">13</td><td style="text-align:right">149</td><td style="text-align:right">5,815</td><td style="text-align:right"><strong>39.0</strong></td><td style="text-align:right">139.1</td><td style="text-align:right">45</td><td style="text-align:right">6</td><td style="text-align:right">1</td></tr><tr><td style="text-align:right">6</td><td style="text-align:left">SK Raina</td><td style="text-align:right">13</td><td style="text-align:right">200</td><td style="text-align:right">5,528</td><td style="text-align:right">27.6</td><td style="text-align:right">136.7</td><td style="text-align:right">39</td><td style="text-align:right">1</td><td style="text-align:right">0</td></tr><tr><td style="text-align:right">7</td><td style="text-align:left">MS Dhoni</td><td style="text-align:right">18</td><td style="text-align:right">241</td><td style="text-align:right">5,439</td><td style="text-align:right">22.6</td><td style="text-align:right">137.5</td><td style="text-align:right">24</td><td style="text-align:right">0</td><td style="text-align:right">0</td></tr><tr><td style="text-align:right">8</td><td style="text-align:left">AM Rahane</td><td style="text-align:right">18</td><td style="text-align:right">197</td><td style="text-align:right">5,367</td><td style="text-align:right">27.2</td><td style="text-align:right">125.6</td><td style="text-align:right">35</td><td style="text-align:right">2</td><td style="text-align:right">0</td></tr><tr><td style="text-align:right">9</td><td style="text-align:left">SV Samson</td><td style="text-align:right">14</td><td style="text-align:right">185</td><td style="text-align:right">5,181</td><td style="text-align:right">28.0</td><td style="text-align:right">141.1</td><td style="text-align:right">27</td><td style="text-align:right">5</td><td style="text-align:right">0</td></tr><tr><td style="text-align:right">10</td><td style="text-align:left">AB de Villiers</td><td style="text-align:right">14</td><td style="text-align:right">170</td><td style="text-align:right">5,162</td><td style="text-align:right">30.4</td><td style="text-align:right"><strong>151.7</strong></td><td style="text-align:right">40</td><td style="text-align:right">3</td><td style="text-align:right">0</td></tr></tbody></table></div>
+<p><em>(Note: Super-over runs are excluded everywhere to match official IPL Orange Cap rules. Remember: <code>V Kohli</code>&#x27;s 2,007-run gap over #2 <code>RG Sharma</code> is one of the largest records in franchise T20 history.)</em></p>
+<hr>
+<h2 id="3-who-actually-wins-the-orange-cap-patterns-surprises" class="section-heading">3. Who Actually Wins the Orange Cap? (Patterns &amp; Surprises)</h2>
+<p>We extracted all <strong>19 Orange Cap winners</strong> directly from ball-by-ball records (2008–2026):</p>
+<div class="table-wrap"><table class="data-table wide-table"><thead><tr><th style="text-align:right">Season</th><th style="text-align:left">Winner</th><th style="text-align:left">Team</th><th style="text-align:right">Inn</th><th style="text-align:right">Runs</th><th style="text-align:right">R/Inn</th><th style="text-align:right">SR</th><th style="text-align:right">4s</th><th style="text-align:right">6s</th><th style="text-align:right">50+ Scores</th><th style="text-align:right">HS</th><th style="text-align:right">Win Margin</th></tr></thead><tbody><tr><td style="text-align:right">2008</td><td style="text-align:left">SE Marsh</td><td style="text-align:left">PBKS</td><td style="text-align:right">11</td><td style="text-align:right">616</td><td style="text-align:right">56.0</td><td style="text-align:right">139.7</td><td style="text-align:right">59</td><td style="text-align:right">26</td><td style="text-align:right">6</td><td style="text-align:right">115</td><td style="text-align:right">+82</td></tr><tr><td style="text-align:right">2009</td><td style="text-align:left">ML Hayden</td><td style="text-align:left">CSK</td><td style="text-align:right">12</td><td style="text-align:right">572</td><td style="text-align:right">47.7</td><td style="text-align:right">144.8</td><td style="text-align:right">60</td><td style="text-align:right">22</td><td style="text-align:right">5</td><td style="text-align:right">89</td><td style="text-align:right">+77</td></tr><tr><td style="text-align:right">2010</td><td style="text-align:left">SR Tendulkar</td><td style="text-align:left">MI</td><td style="text-align:right">15</td><td style="text-align:right">618</td><td style="text-align:right">41.2</td><td style="text-align:right">132.6</td><td style="text-align:right">86</td><td style="text-align:right">3</td><td style="text-align:right">5</td><td style="text-align:right">89</td><td style="text-align:right">+46</td></tr><tr><td style="text-align:right">2011</td><td style="text-align:left">CH Gayle</td><td style="text-align:left">RCB</td><td style="text-align:right">12</td><td style="text-align:right">608</td><td style="text-align:right">50.7</td><td style="text-align:right">183.1</td><td style="text-align:right">56</td><td style="text-align:right">44</td><td style="text-align:right">5</td><td style="text-align:right">107</td><td style="text-align:right">+51</td></tr><tr><td style="text-align:right">2012</td><td style="text-align:left">CH Gayle</td><td style="text-align:left">RCB</td><td style="text-align:right">14</td><td style="text-align:right">733</td><td style="text-align:right">52.4</td><td style="text-align:right">160.7</td><td style="text-align:right">46</td><td style="text-align:right">59</td><td style="text-align:right">8</td><td style="text-align:right">128</td><td style="text-align:right">+143</td></tr><tr><td style="text-align:right">2013</td><td style="text-align:left">MEK Hussey</td><td style="text-align:left">CSK</td><td style="text-align:right">17</td><td style="text-align:right">733</td><td style="text-align:right">43.1</td><td style="text-align:right">129.5</td><td style="text-align:right">81</td><td style="text-align:right">17</td><td style="text-align:right">6</td><td style="text-align:right">95</td><td style="text-align:right">+25</td></tr><tr><td style="text-align:right">2014</td><td style="text-align:left">RV Uthappa</td><td style="text-align:left">KKR</td><td style="text-align:right">16</td><td style="text-align:right">660</td><td style="text-align:right">41.3</td><td style="text-align:right">137.8</td><td style="text-align:right">74</td><td style="text-align:right">18</td><td style="text-align:right">5</td><td style="text-align:right">83</td><td style="text-align:right">+94</td></tr><tr><td style="text-align:right">2015</td><td style="text-align:left">DA Warner</td><td style="text-align:left">SRH</td><td style="text-align:right">14</td><td style="text-align:right">562</td><td style="text-align:right">40.1</td><td style="text-align:right">156.5</td><td style="text-align:right">65</td><td style="text-align:right">21</td><td style="text-align:right">7</td><td style="text-align:right">91</td><td style="text-align:right">+22</td></tr><tr><td style="text-align:right">2016</td><td style="text-align:left"><strong>V Kohli</strong></td><td style="text-align:left">RCB</td><td style="text-align:right">16</td><td style="text-align:right"><strong>973</strong></td><td style="text-align:right"><strong>60.8</strong></td><td style="text-align:right">152.0</td><td style="text-align:right">83</td><td style="text-align:right">38</td><td style="text-align:right"><strong>11</strong></td><td style="text-align:right">113</td><td style="text-align:right">+125</td></tr><tr><td style="text-align:right">2017</td><td style="text-align:left">DA Warner</td><td style="text-align:left">SRH</td><td style="text-align:right">14</td><td style="text-align:right">641</td><td style="text-align:right">45.8</td><td style="text-align:right">141.8</td><td style="text-align:right">63</td><td style="text-align:right">26</td><td style="text-align:right">5</td><td style="text-align:right">126</td><td style="text-align:right">+143</td></tr><tr><td style="text-align:right">2018</td><td style="text-align:left">KS Williamson</td><td style="text-align:left">SRH</td><td style="text-align:right">17</td><td style="text-align:right">735</td><td style="text-align:right">43.2</td><td style="text-align:right">142.4</td><td style="text-align:right">63</td><td style="text-align:right">28</td><td style="text-align:right">8</td><td style="text-align:right">84</td><td style="text-align:right">+51</td></tr><tr><td style="text-align:right">2019</td><td style="text-align:left">DA Warner</td><td style="text-align:left">SRH</td><td style="text-align:right">12</td><td style="text-align:right">692</td><td style="text-align:right">57.7</td><td style="text-align:right">143.9</td><td style="text-align:right">57</td><td style="text-align:right">21</td><td style="text-align:right">9</td><td style="text-align:right">100</td><td style="text-align:right">+99</td></tr><tr><td style="text-align:right">2020</td><td style="text-align:left">KL Rahul</td><td style="text-align:left">PBKS</td><td style="text-align:right">14</td><td style="text-align:right">670</td><td style="text-align:right">47.9</td><td style="text-align:right">129.3</td><td style="text-align:right">58</td><td style="text-align:right">23</td><td style="text-align:right">6</td><td style="text-align:right">132</td><td style="text-align:right">+52</td></tr><tr><td style="text-align:right">2021</td><td style="text-align:left">RD Gaikwad</td><td style="text-align:left">CSK</td><td style="text-align:right">16</td><td style="text-align:right">635</td><td style="text-align:right">39.7</td><td style="text-align:right">136.3</td><td style="text-align:right">64</td><td style="text-align:right">23</td><td style="text-align:right">5</td><td style="text-align:right">101</td><td style="text-align:right"><strong>+2</strong></td></tr><tr><td style="text-align:right">2022</td><td style="text-align:left">JC Buttler</td><td style="text-align:left">RR</td><td style="text-align:right">17</td><td style="text-align:right">863</td><td style="text-align:right">50.8</td><td style="text-align:right">149.1</td><td style="text-align:right">83</td><td style="text-align:right">45</td><td style="text-align:right">8</td><td style="text-align:right">116</td><td style="text-align:right"><strong>+247</strong></td></tr><tr><td style="text-align:right">2023</td><td style="text-align:left">Shubman Gill</td><td style="text-align:left">GT</td><td style="text-align:right">17</td><td style="text-align:right">890</td><td style="text-align:right">52.4</td><td style="text-align:right">157.8</td><td style="text-align:right">85</td><td style="text-align:right">33</td><td style="text-align:right">7</td><td style="text-align:right">129</td><td style="text-align:right">+160</td></tr><tr><td style="text-align:right">2024</td><td style="text-align:left">V Kohli</td><td style="text-align:left">RCB</td><td style="text-align:right">15</td><td style="text-align:right">741</td><td style="text-align:right">49.4</td><td style="text-align:right">154.7</td><td style="text-align:right">62</td><td style="text-align:right">38</td><td style="text-align:right">6</td><td style="text-align:right">113</td><td style="text-align:right">+158</td></tr><tr><td style="text-align:right">2025</td><td style="text-align:left">B Sai Sudharsan</td><td style="text-align:left">GT</td><td style="text-align:right">15</td><td style="text-align:right">759</td><td style="text-align:right">50.6</td><td style="text-align:right">156.2</td><td style="text-align:right"><strong>88</strong></td><td style="text-align:right">21</td><td style="text-align:right">7</td><td style="text-align:right">108</td><td style="text-align:right">+42</td></tr><tr><td style="text-align:right">2026</td><td style="text-align:left">V Suryavanshi</td><td style="text-align:left">RR</td><td style="text-align:right">16</td><td style="text-align:right">776</td><td style="text-align:right">48.5</td><td style="text-align:right"><strong>237.3</strong></td><td style="text-align:right">63</td><td style="text-align:right"><strong>72</strong></td><td style="text-align:right">6</td><td style="text-align:right">103</td><td style="text-align:right">+44</td></tr></tbody></table></div>
+<h3 id="the-big-myth-busting-finding-what-separates-1-from-210">The Big Myth-Busting Finding: What Separates #1 from #2–#10?</h3>
+<p>Many fans assume the Orange Cap winner just played more matches or hit one insane 150-run knock. <strong>The data says otherwise:</strong></p>
+<div class="table-wrap"><table class="data-table"><thead><tr><th style="text-align:left">Group</th><th style="text-align:right">Avg Runs</th><th style="text-align:right">Avg Innings</th><th style="text-align:right">Avg Batting Position</th><th style="text-align:right">Runs / Inn</th><th style="text-align:right">Balls / Inn</th><th style="text-align:right">Strike Rate</th><th style="text-align:right">50+ Scores</th><th style="text-align:right">Share of Runs from Highest Score</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Orange Cap (#1)</strong></td><td style="text-align:right"><strong>709.3</strong></td><td style="text-align:right">14.7</td><td style="text-align:right"><strong>1.53</strong> (Opener)</td><td style="text-align:right"><strong>48.4</strong></td><td style="text-align:right"><strong>32.3</strong></td><td style="text-align:right"><strong>151.9</strong></td><td style="text-align:right"><strong>6.6</strong></td><td style="text-align:right"><strong>15.2%</strong> (Lowest!)</td></tr><tr><td style="text-align:left"><strong>Contenders (#2–#10)</strong></td><td style="text-align:right">510.1</td><td style="text-align:right"><strong>14.9</strong></td><td style="text-align:right">2.50</td><td style="text-align:right">34.6</td><td style="text-align:right">24.3</td><td style="text-align:right">143.5</td><td style="text-align:right">4.1</td><td style="text-align:right">17.7%</td></tr><tr><td style="text-align:left"><strong>Other Regulars (#11+, ≥6 inn)</strong></td><td style="text-align:right">208.9</td><td style="text-align:right">10.3</td><td style="text-align:right">4.59</td><td style="text-align:right">19.3</td><td style="text-align:right">14.6</td><td style="text-align:right">131.8</td><td style="text-align:right">1.0</td><td style="text-align:right"><strong>29.1%</strong> (Highest!)</td></tr></tbody></table></div>
+<ol><li><strong>Innings played are basically identical</strong> between #1 (<code>14.7</code>) and #2–#10 (<code>14.9</code>).</li><li><strong>Batting position is huge:</strong> Almost every winner opens! On average, winners walk in at <strong>#1.53</strong> — meaning maximum balls available.</li><li><strong>Consistency beats fireworks:</strong> Winners get only <strong>15.2%</strong> of their season&#x27;s runs from their biggest single innings (versus <strong>29.1%</strong> for regular #11+ batters!). They simply pile up <strong>6–7 fifties/hundreds</strong> and occupy the crease for <strong>~32 balls per innings</strong>.</li></ol>
+<figure class="chart-card"><img src="file:///C:/Users/hp/Desktop/HANISH/ORANGE_CAP/outputs/charts/01_orange_cap_winning_runs.png" alt="Orange Cap Winning Runs"><figcaption>Orange Cap Winning Runs</figcaption></figure>
+<figure class="chart-card"><img src="file:///C:/Users/hp/Desktop/HANISH/ORANGE_CAP/outputs/charts/03_orange_cap_vs_contenders.png" alt="Orange Cap vs Contenders"><figcaption>Orange Cap vs Contenders</figcaption></figure>
+<hr>
+<h2 id="4-recent-form-landscape-20222026" class="section-heading">4. Recent Form Landscape (2022–2026)</h2>
+<p>Over the last five IPL seasons (2022–2026), three distinct profiles stand out:</p>
+<ul><li><strong>The Consistent Volume Machines:</strong><ul class="sub-list"><li><strong>Shubman Gill (GT):</strong> 3,181 runs in 76 innings (41.9 R/inn, SR 152.6, trend <strong>+25.8 runs/yr</strong>)</li><li><strong>V Kohli (RCB):</strong> 3,053 runs in 76 innings (40.2 R/inn, SR 146.0, trend <strong>+68.6 runs/yr</strong>)</li><li><strong>JC Buttler (GT):</strong> 2,678 runs in 72 innings (37.2 R/inn, SR 149.5, trend <strong>−52.8 runs/yr</strong> — cooling from his historic 2022 peak of 863)</li><li><strong>KL Rahul (DC):</strong> 2,542 runs in 64 innings (39.7 R/inn, SR 142.9, trend <strong>+21.9 runs/yr</strong>)</li></ul></li><li><strong>The Rocket-Ship Climber:</strong><ul class="sub-list"><li><strong>B Sai Sudharsan (GT):</strong> 2,515 runs in just <strong>57 innings</strong> — <strong>44.1 R/inn</strong> (the <strong>highest</strong> among top scorers!) and a staggering <strong>+155.1 runs/year</strong> trend slope!</li></ul></li><li><strong>The Middle-Order Anomaly:</strong><ul class="sub-list"><li><strong>H Klaasen (SRH):</strong> 2,038 runs in just 54 innings (37.7 R/inn, SR 169.1, trend <strong>+53.6 runs/yr</strong>) — virtually the only #4–#5 batter scoring at opener volume.</li></ul></li><li><strong>The Ultra-Aggressive Boundary Disruptors:</strong><ul class="sub-list"><li><strong>V Suryavanshi (RR):</strong> 776 runs in 2026 alone (SR <strong>237.3</strong>, 72 sixes, <strong>88.1%</strong> boundary share — shattering Chris Gayle&#x27;s single-season sixes record of 59!)</li><li><strong>Abhishek Sharma (SRH):</strong> 2,138 runs in 5 years at <strong>SR 175.8</strong> and <strong>75.8%</strong> boundary share.</li></ul></li></ul>
+<figure class="chart-card"><img src="file:///C:/Users/hp/Desktop/HANISH/ORANGE_CAP/outputs/charts/05_recent_form_trends_2022_2026.png" alt="Recent Form Trends 2022-2026"><figcaption>Recent Form Trends 2022-2026</figcaption></figure>
+<hr>
+<h2 id="5-how-our-prediction-formula-works-no-math-phd-required" class="section-heading">5. How Our Prediction Formula Works (No Math PhD Required)</h2>
+<p>Think of <strong>Multiple Linear Regression</strong> like a smart recipe that mixes <strong>7 ingredients</strong> (all measured <em>before</em> the season starts) to estimate a player&#x27;s upcoming seasonal run total:</p>
+<pre><code class="lang-text">Predicted Runs = 61.45
+               + (  2.9225 × Last Season Runs per Innings )
+               + (  2.8937 × Last Season Innings Batted   )
+               + (  0.2098 × Last Season Strike Rate      )
+               − ( 16.1897 × Last Season Batting Position )
+               + (  0.3947 × 3-Year Average Seasonal Runs )
+               − (  1.0499 × Last Season Boundary %       )
+               + (  0.2730 × League Avg Runs per Match    )</code></pre>
+<h3 id="what-each-ingredient-means-in-plain-english">What Each Ingredient Means in Plain English</h3>
+<div class="table-wrap"><table class="data-table"><thead><tr><th style="text-align:left">Ingredient</th><th style="text-align:right">Weight (<code>b</code>)</th><th style="text-align:right">Relative Impact*</th><th style="text-align:left">Plain-English Meaning</th></tr></thead><tbody><tr><td style="text-align:left"><strong>3-Year Avg Runs</strong></td><td style="text-align:right"><code>+0.3947</code></td><td style="text-align:right"><strong>+58.7</strong> (#1!)</td><td style="text-align:left">Has this batter <em>repeatedly</em> scored big across multiple seasons? Rewards proven track records over one-hit wonders.</td></tr><tr><td style="text-align:left"><strong>Batting Position</strong></td><td style="text-align:right"><code>−16.1897</code></td><td style="text-align:right"><strong>−41.0</strong> (#2!)</td><td style="text-align:left">Every slot lower in the batting order costs <strong>~16.2 predicted runs</strong>. Opening (#1) vs batting #5 costs <strong>~65 runs</strong> simply due to fewer balls left!</td></tr><tr><td style="text-align:left"><strong>Runs per Innings</strong></td><td style="text-align:right"><code>+2.9225</code></td><td style="text-align:right"><strong>+32.1</strong> (#3!)</td><td style="text-align:left">How many runs did the player typically produce each time they walked out to bat last year? (Our honest substitute for official batting average.)</td></tr><tr><td style="text-align:left"><strong>Boundary %</strong></td><td style="text-align:right"><code>−1.0499</code></td><td style="text-align:right"><strong>−17.1</strong> (#4!)</td><td style="text-align:left"><em>Wait — why negative?!</em> When two players score at the <strong>same speed and batting position</strong>, the one relying heavily on risky 4s/6s tends to drop off slightly more next season than the one rotating strike calmly with 1s and 2s!</td></tr><tr><td style="text-align:left"><strong>Innings Batted</strong></td><td style="text-align:right"><code>+2.8937</code></td><td style="text-align:right"><strong>+12.2</strong> (#5)</td><td style="text-align:left">Playing more games last year signals fitness, franchise trust, and a secure spot in the XI.</td></tr><tr><td style="text-align:left"><strong>Strike Rate</strong></td><td style="text-align:right"><code>+0.2098</code></td><td style="text-align:right"><strong>+6.7</strong> (#6)</td><td style="text-align:left">Scoring faster squeezes a few extra runs out of the same number of balls faced.</td></tr><tr><td style="text-align:left"><strong>League Avg Runs/Match</strong></td><td style="text-align:right"><code>+0.2730</code></td><td style="text-align:right"><strong>+5.9</strong> (#7)</td><td style="text-align:left">Adjusts predictions upward during modern high-scoring IPL eras (like 2023–2026) and downward in lower-scoring eras.</td></tr></tbody></table></div>
+<p><em>*Relative Impact (&quot;Standardized Beta&quot;) tells you how many runs a prediction shifts when a single stat moves up by one typical &quot;step&quot; (1 standard deviation) across IPL batters — putting runs, percentages, and batting positions on a fair apples-to-apples scale.</em></p>
+<hr>
+<h2 id="6-how-well-did-the-model-perform-in-historical-blind-tests" class="section-heading">6. How Well Did the Model Perform in Historical &quot;Blind Tests&quot;?</h2>
+<p>We tested the model fairly by playing <strong>&quot;no time machine&quot;</strong>: to predict 2022, it could only see 2008–2021; to predict 2023, only 2008–2022; and so on up through 2026!</p>
+<h3 id="a-overall-accuracy-20222026-walk-forward-blind-tests">A. Overall Accuracy (2022–2026 Walk-Forward Blind Tests)</h3>
+<div class="table-wrap"><table class="data-table"><thead><tr><th style="text-align:left">Model Tested</th><th style="text-align:right">Features</th><th style="text-align:left">Weighting</th><th style="text-align:right">Avg Miss (MAE)</th><th style="text-align:right">Big-Miss Score (RMSE)</th><th style="text-align:right">Explained Variance (R²)</th><th style="text-align:right">Top-10 Overlap</th><th style="text-align:right">Ranking Score (Spearman ρ)</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Simple Baseline</strong> (Last year&#x27;s runs only)</td><td style="text-align:right">1</td><td style="text-align:left">Equal (2009+)</td><td style="text-align:right">107.6 runs</td><td style="text-align:right">143.7 runs</td><td style="text-align:right">0.420 (42.0%)</td><td style="text-align:right">3.4 / 10</td><td style="text-align:right">0.709</td></tr><tr><td style="text-align:left">Compact Core</td><td style="text-align:right">5</td><td style="text-align:left">Equal (2009+)</td><td style="text-align:right">98.3 runs</td><td style="text-align:right">134.5 runs</td><td style="text-align:right">0.492 (49.2%)</td><td style="text-align:right">4.4 / 10</td><td style="text-align:right">0.735</td></tr><tr><td style="text-align:left"><strong>Selected Cricket MLR (Chosen)</strong></td><td style="text-align:right"><strong>7</strong></td><td style="text-align:left"><strong>Equal (2009+)</strong></td><td style="text-align:right"><strong>98.2 runs</strong></td><td style="text-align:right"><strong>134.0 runs</strong></td><td style="text-align:right"><strong>0.496 (49.6%)</strong></td><td style="text-align:right"><strong>5.0 / 10</strong></td><td style="text-align:right"><strong>0.741</strong></td></tr><tr><td style="text-align:left">Selected + Momentum (<code>runs_trend</code>)</td><td style="text-align:right">8</td><td style="text-align:left">Equal (2009+)</td><td style="text-align:right">98.3 runs</td><td style="text-align:right">134.0 runs</td><td style="text-align:right">0.496 (49.6%)</td><td style="text-align:right">5.0 / 10</td><td style="text-align:right">0.740</td></tr><tr><td style="text-align:left">&quot;Kitchen Sink&quot; (throw everything in)</td><td style="text-align:right">13</td><td style="text-align:left">Equal (2009+)</td><td style="text-align:right">98.8 runs</td><td style="text-align:right">133.1 runs</td><td style="text-align:right">0.503 (50.3%)</td><td style="text-align:right">4.8 / 10</td><td style="text-align:right">0.747</td></tr><tr><td style="text-align:left">Selected MLR (recency decay <code>0.90</code>)</td><td style="text-align:right">7</td><td style="text-align:left">Newer heavier</td><td style="text-align:right">98.4 runs</td><td style="text-align:right">134.2 runs</td><td style="text-align:right">0.494 (49.4%)</td><td style="text-align:right">5.0 / 10</td><td style="text-align:right">0.741</td></tr><tr><td style="text-align:left">Selected MLR (recency decay <code>0.80</code>)</td><td style="text-align:right">7</td><td style="text-align:left">Newer much heavier</td><td style="text-align:right">98.9 runs</td><td style="text-align:right">134.7 runs</td><td style="text-align:right">0.490 (49.0%)</td><td style="text-align:right">5.0 / 10</td><td style="text-align:right">0.741</td></tr><tr><td style="text-align:left">Selected MLR (2016+ only)</td><td style="text-align:right">7</td><td style="text-align:left">Drop old seasons</td><td style="text-align:right">99.1 runs</td><td style="text-align:right">134.9 runs</td><td style="text-align:right">0.490 (49.0%)</td><td style="text-align:right">4.8 / 10</td><td style="text-align:right">0.738</td></tr></tbody></table></div>
+<p><strong>Fixed Split Cross-Check</strong> (Train 2009–2022 <code>n=1,106</code>, Test 2023–2026 <code>n=372</code>): <strong>MAE = 97.8 runs, RMSE = 133.7 runs, R² = 0.514</strong>.</p>
+<h3 id="b-season-by-season-blind-test-results">B. Season-by-Season Blind Test Results</h3>
+<div class="table-wrap"><table class="data-table"><thead><tr><th style="text-align:right">Test Season</th><th style="text-align:right">Players Tested</th><th style="text-align:right">Avg Miss (MAE)</th><th style="text-align:right">RMSE</th><th style="text-align:right">R²</th><th style="text-align:right">Top-10 Overlap</th><th style="text-align:left">Actual Orange Cap Winner</th><th style="text-align:right">Where Our Model Ranked Them</th></tr></thead><tbody><tr><td style="text-align:right">2022</td><td style="text-align:right">77</td><td style="text-align:right">99.1</td><td style="text-align:right">135.8</td><td style="text-align:right">0.380</td><td style="text-align:right">5 / 10</td><td style="text-align:left">JC Buttler (863)</td><td style="text-align:right">#17 <em>(breakout year!)</em></td></tr><tr><td style="text-align:right">2023</td><td style="text-align:right">92</td><td style="text-align:right">95.6</td><td style="text-align:right">135.1</td><td style="text-align:right">0.538</td><td style="text-align:right"><strong>6 / 10</strong></td><td style="text-align:left">Shubman Gill (890)</td><td style="text-align:right"><strong>#5</strong></td></tr><tr><td style="text-align:right">2024</td><td style="text-align:right">93</td><td style="text-align:right">104.5</td><td style="text-align:right">138.5</td><td style="text-align:right">0.360</td><td style="text-align:right">3 / 10</td><td style="text-align:left">V Kohli (741)</td><td style="text-align:right"><strong>#4</strong></td></tr><tr><td style="text-align:right">2025</td><td style="text-align:right">94</td><td style="text-align:right">98.8</td><td style="text-align:right">135.4</td><td style="text-align:right">0.506</td><td style="text-align:right"><strong>6 / 10</strong></td><td style="text-align:left">B Sai Sudharsan (759)</td><td style="text-align:right"><strong>#10</strong></td></tr><tr><td style="text-align:right">2026</td><td style="text-align:right">93</td><td style="text-align:right"><strong>93.2</strong></td><td style="text-align:right"><strong>125.1</strong></td><td style="text-align:right"><strong>0.606</strong></td><td style="text-align:right">5 / 10</td><td style="text-align:left">V Suryavanshi (776)</td><td style="text-align:right">#29 <em>(rookie breakout!)</em></td></tr></tbody></table></div>
+<p><strong>What does this tell a regular cricket fan?</strong></p>
+<ul><li>When an <strong>established star</strong> wins the Orange Cap (Gill &#x27;23, Kohli &#x27;24, Sudharsan &#x27;25), our model consistently puts them inside the <strong>Top 10 (and even Top 5!)</strong> <em>before a single ball is bowled</em>.</li><li>When a <strong>sudden breakout</strong> happens (Buttler jumping to 863 in 2022; teenage sensation Suryavanshi jumping from a short 2025 cameo to 776 in 2026), <strong>no simple pre-season linear formula sees that spike coming</strong>.</li><li>In <strong>2026</strong>, our model&#x27;s top three pre-season predictions were <strong>#1 Kohli (actual #4, 675)</strong>, <strong>#2 Gill (actual #2, 732)</strong>, and <strong>#3 Sudharsan (actual #3, 722)</strong> — extraordinary accuracy on the elite tier!</li></ul>
+<figure class="chart-card"><img src="file:///C:/Users/hp/Desktop/HANISH/ORANGE_CAP/outputs/charts/07_actual_vs_predicted.png" alt="Actual vs Predicted Runs"><figcaption>Actual vs Predicted Runs</figcaption></figure>
+<figure class="chart-card"><img src="file:///C:/Users/hp/Desktop/HANISH/ORANGE_CAP/outputs/charts/08_walkforward_top10_validation.png" alt="Walk-Forward Validation &amp; 2026 Backtest"><figcaption>Walk-Forward Validation &amp; 2026 Backtest</figcaption></figure>
+<hr>
+<h2 id="7-ipl-2027-orange-cap-predictions-breakdown" class="section-heading">7. IPL 2027 Orange Cap Predictions &amp; Breakdown</h2>
+<p>After applying verified post-auction squad &amp; availability updates (as of Dec 27, 2026), <strong>113 eligible batters</strong> (played ≥3 innings in 2026) were ranked strictly by the trained formula:</p>
+<div class="table-wrap"><table class="data-table"><thead><tr><th style="text-align:right">Rank</th><th style="text-align:left">Player</th><th style="text-align:left">2027 Team</th><th style="text-align:right">Predicted Runs</th><th style="text-align:right">Realistic ±1 RMSE Band</th><th style="text-align:left">2026 Stats</th><th style="text-align:right">3Y Avg Runs</th><th style="text-align:left">Why the Model Ranks Them Here</th></tr></thead><tbody><tr><td style="text-align:right"><strong>1</strong></td><td style="text-align:left"><strong>B Sai Sudharsan</strong></td><td style="text-align:left">GT</td><td style="text-align:right"><strong>547.4</strong></td><td style="text-align:right">413–681</td><td style="text-align:left">722 runs, 17 inn, SR 158.0, pos 1.0, Bdy 66.5%</td><td style="text-align:right">669</td><td style="text-align:left">Best blend of #1 opener slot, 17-inn volume, +186 run 3Y pedigree, and low boundary-variance penalty.</td></tr><tr><td style="text-align:right"><strong>2</strong></td><td style="text-align:left"><strong>V Kohli</strong></td><td style="text-align:left">RCB</td><td style="text-align:right"><strong>538.7</strong></td><td style="text-align:right">405–673</td><td style="text-align:left">675 runs, 16 inn, SR 165.8, pos 2.0, Bdy 65.5%</td><td style="text-align:right"><strong>691</strong></td><td style="text-align:left"><strong>Highest 3Y avg in the league (+195 push!)</strong> and safest opener balance (65.5% bdy). Only 8.7 behind #1!</td></tr><tr><td style="text-align:right"><strong>3</strong></td><td style="text-align:left"><strong>Shubman Gill</strong></td><td style="text-align:left">GT</td><td style="text-align:right"><strong>511.6</strong></td><td style="text-align:right">378–646</td><td style="text-align:left">732 runs, 16 inn, SR 163.0, pos 2.0, Bdy 67.5%</td><td style="text-align:right">603</td><td style="text-align:left">Highest 2026 R/Inn among the top three (+78 push); slightly behind on 3Y avg only because 2024 was quieter.</td></tr><tr><td style="text-align:right">4</td><td style="text-align:left">KL Rahul</td><td style="text-align:left">DC</td><td style="text-align:right">479.5</td><td style="text-align:right">346–613</td><td style="text-align:left">593 runs, 14 inn, SR 174.4, pos 1.8, Bdy 69.1%</td><td style="text-align:right">551</td><td style="text-align:left">Ultra-reliable top-order output, improved modern SR (174.4), strong 3Y average.</td></tr><tr><td style="text-align:right">5</td><td style="text-align:left">V Suryavanshi</td><td style="text-align:left">RR</td><td style="text-align:right">478.5</td><td style="text-align:right">345–613</td><td style="text-align:left"><strong>776 runs</strong>, 16 inn, <strong>SR 237.3</strong>, pos 2.0, <strong>Bdy 88.1%</strong></td><td style="text-align:right">514</td><td style="text-align:left">Biggest 2026 R/Inn (+86) &amp; SR (+23) boost, offset by <strong>−34 boundary-variance penalty</strong> &amp; shorter 2Y history.</td></tr><tr><td style="text-align:right">6</td><td style="text-align:left">Abhishek Sharma</td><td style="text-align:left">SRH</td><td style="text-align:right">447.3</td><td style="text-align:right">313–581</td><td style="text-align:left">563 runs, 15 inn, SR 204.7, pos 1.3, Bdy 81.3%</td><td style="text-align:right">495</td><td style="text-align:left">Elite opening slot &amp; blistering SR, tempered by high boundary reliance (−27 penalty).</td></tr><tr><td style="text-align:right">7</td><td style="text-align:left">H Klaasen</td><td style="text-align:left">SRH</td><td style="text-align:right">437.8</td><td style="text-align:right">304–572</td><td style="text-align:left">624 runs, 15 inn, SR 160.0, <strong>pos 4.3</strong>, Bdy <strong>60.6%</strong></td><td style="text-align:right">530</td><td style="text-align:left"><strong>Only middle-order batter in Top 10.</strong> Tiny boundary penalty (−4.8!) &amp; huge 3Y consistency keep him right there.</td></tr><tr><td style="text-align:right">8</td><td style="text-align:left">P Simran Singh</td><td style="text-align:left">PBKS</td><td style="text-align:right">435.4</td><td style="text-align:right">301–569</td><td style="text-align:left">510 runs, 13 inn, SR 168.9, pos 1.9, Bdy 70.2%</td><td style="text-align:right">481</td><td style="text-align:left">Steady opener trajectory across 3 seasons (slightly fewer innings in 2026 held him back).</td></tr><tr><td style="text-align:right">9</td><td style="text-align:left">SV Samson</td><td style="text-align:left">CSK</td><td style="text-align:right">413.1</td><td style="text-align:right">279–547</td><td style="text-align:left">477 runs, 14 inn, SR 165.6, pos 1.0, Bdy 74.6%</td><td style="text-align:right">431</td><td style="text-align:left">Full-time opening role at CSK (+64 position boost), slightly lower 3Y consistency.</td></tr><tr><td style="text-align:right">10</td><td style="text-align:left">YBK Jaiswal</td><td style="text-align:left">RR</td><td style="text-align:right">412.1</td><td style="text-align:right">278–546</td><td style="text-align:left">427 runs, 16 inn, SR 152.5, pos 1.0, Bdy 74.0%</td><td style="text-align:right">474</td><td style="text-align:left">Top-order lock + strong 3Y average keep him in the Top 10 despite a quieter 2026.</td></tr></tbody></table></div>
+<p><strong>Verified Exclusions (Out of IPL 2027):</strong></p>
+<ul><li><strong>Mitchell Marsh</strong> (unfiltered prediction: 426.2) — withdrew from IPL 2027 to sign with PSL.</li><li><strong>Travis Head</strong> (unfiltered prediction: 390.0) — released / opted out of IPL 2027 to manage international workload.</li><li><strong>Ajinkya Rahane</strong> (unfiltered prediction: 342.7) — retired from IPL ahead of 2027.</li></ul>
+<p><em>Notable Near-Misses (#11–#16):</em> C Connolly (<code>411.1</code>), RD Rickelton (<code>406.6</code>), Ishan Kishan (<code>405.7</code>), SS Iyer (<code>404.5</code>), Priyansh Arya (<code>402.0</code>), JC Buttler (<code>399.2</code>).</p>
+<h3 id="reading-the-factor-contributions-chart">Reading the Factor Contributions Chart</h3>
+<p>Every player starts from the <strong>historical average eligible batter (<code>197.8 runs</code>)</strong> — then each coloured bar adds or subtracts runs based on how far that player sits above or below average. Notice the brown bar going <strong>left</strong> (negative) for extreme boundary-hitters (<code>V Suryavanshi</code>, <code>Abhishek Sharma</code>) while the purple bar (<code>3Y Avg Runs</code>) drives <strong>nearly half</strong> of the advantage for <code>B Sai Sudharsan</code> and <code>V Kohli</code>!</p>
+<figure class="chart-card"><img src="file:///C:/Users/hp/Desktop/HANISH/ORANGE_CAP/outputs/charts/10_ipl_2027_factor_contributions.png" alt="IPL 2027 Factor Contributions"><figcaption>IPL 2027 Factor Contributions</figcaption></figure>
+<hr>
+<h2 id="8-the-machine-learning-nuances-explained-for-everyone" class="section-heading">8. The Machine Learning Nuances — Explained for Everyone</h2>
+<p>Here are the subtle statistical decisions that separate a <em>rigorous</em> ML project from a naive tutorial script:</p>
+<h3 id="1-preventing-data-leakage-never-peeking-at-the-exam-key">1. Preventing &quot;Data Leakage&quot; (Never Peeking at the Exam Key)</h3>
+<ul><li><strong>What people get wrong:</strong> Using a player&#x27;s <em>2026</em> batting strike rate or <em>2026</em> innings count to predict their <em>2026</em> runs. Of course that gets 95% accuracy — you already cheated by seeing how often they batted in 2026!</li><li><strong>What we did:</strong> Every prediction for season <code>T</code> only touches data from seasons <code>&lt;= T−1</code>. Even subtler: we did <strong>not</strong> remove injured players who only played 2 games in the test season (<code>T</code>)! Why? Because before the season starts, <em>you don&#x27;t know who will get injured</em>. Keeping them inside our error metrics gives a brutally honest picture of real-world forecasting.</li></ul>
+<h3 id="2-chronological-walk-forward-validation-respecting-the-arrow-of-time">2. Chronological Walk-Forward Validation (Respecting the Arrow of Time)</h3>
+<ul><li><strong>What people get wrong:</strong> Randomly shuffling all 2009–2026 rows into 80% train / 20% test. That lets the model learn from <em>2025</em> scoring trends to &quot;predict&quot; <em>2014</em>!</li><li><strong>What we did:</strong> We used <strong>expanding-window walk-forward validation</strong>: train on <code>2009–2021</code> → test <code>2022</code>; train on <code>2009–2022</code> → test <code>2023</code>; ... up to <code>2026</code>. That mimics real life, where you only ever know the past.</li></ul>
+<h3 id="3-why-we-tested-and-rejected-recency-weighting">3. Why We Tested (and Rejected!) Recency Weighting</h3>
+<ul><li><strong>Intuition says:</strong> &quot;Surely recent years like 2023–2026 matter more than 2010 — let&#x27;s give older seasons lower weights!&quot;</li><li><strong>Data said:</strong> We tested exponential decay (<code>0.90</code>, <code>0.80</code>) <em>and</em> dropping seasons before 2016. <strong>All three performed slightly worse</strong> (<code>MAE 98.4–99.1</code> vs <code>98.2</code>, <code>R² 0.490–0.494</code> vs <code>0.496</code>).</li><li><strong>Why?</strong> Because throwing away (or shrinking) older data gives the model <em>fewer examples</em> to learn from, making the weights noisier. Meanwhile, including <code>env_avg_runs_match</code> already adjusts for the modern high-scoring era without sacrificing sample size (<code>n = 1,478</code>)! <strong>Golden ML rule: test your intuition, don&#x27;t assume it.</strong></li></ul>
+<h3 id="4-parsimony-occams-razor-why-7-features-beat-13">4. Parsimony &amp; Occam&#x27;s Razor (Why 7 Features Beat 13)</h3>
+<ul><li>Throwing 13 overlapping stats into a model (&quot;kitchen sink&quot;) made <strong>average error worse</strong> (<code>MAE 98.8</code> vs <code>98.2</code>) and <strong>Top-10 overlap worse</strong> (<code>4.8/10</code> vs <code>5.0/10</code>), even though raw <code>R²</code> ticked up from <code>0.496</code> to <code>0.503</code>. That&#x27;s classic mild <strong>overfitting</strong>: extra redundant features memorize noise in the past instead of generalizing to the future.</li></ul>
+<h3 id="5-multicollinearity-vif-avoiding-double-counting-witnesses">5. Multicollinearity &amp; VIF (Avoiding &quot;Double-Counting Witnesses&quot;)</h3>
+<ul><li>Imagine asking <strong>two identical twins</strong> what happened and thinking you heard two independent witnesses. In stats, <code>prev_runs</code>, <code>recent_avg_runs_2y</code>, and <code>recent_avg_runs_3y</code> have correlations of <code>0.89–0.97</code>! Including all of them together causes coefficients to wobble wildly.</li><li>We measured <strong>VIF (Variance Inflation Factor)</strong> — a score telling you how much one feature can already be predicted from the others (<code>1</code> = totally independent, <code>&gt;10</code> = serious trouble). Every feature in our final 7-feature model sits comfortably between <strong>1.12 and 5.16</strong>.</li></ul>
+<figure class="chart-card"><img src="file:///C:/Users/hp/Desktop/HANISH/ORANGE_CAP/outputs/charts/06_feature_correlations.png" alt="Feature Correlations"><figcaption>Feature Correlations</figcaption></figure>
+<h3 id="6-the-boundary-paradox-statistical-suppression-correlation-causation">6. The &quot;Boundary %&quot; Paradox (Statistical Suppression — Correlation ≠ Causation!)</h3>
+<ul><li><strong>Looking alone:</strong> Higher <code>prev_boundary_pct</code> has a <strong>positive</strong> correlation (<code>r = +0.253</code>) with next-season runs — simply because good batters hit more boundaries than tailenders!</li><li><strong>Holding other stats fixed inside MLR:</strong> Its coefficient flips <strong>negative (<code>−1.050</code>)</strong>!</li><li><strong>Plain-English explanation:</strong> Picture two openers who both scored <strong>45 runs/innings at a strike rate of 160</strong>. Batter A did it with balanced rotation of strike (<strong>60% boundaries</strong>). Batter B did it by swinging for the fences (<strong>88% boundaries</strong>). Which approach repeats more reliably next season across different pitches and matchups? <strong>Batter A.</strong> The negative sign doesn&#x27;t mean &quot;hitting fours is bad&quot; — it means <em>excess reliance on boundaries over strike rotation</em> signals higher variance and stronger regression to the mean!</li></ul>
+<h3 id="7-regression-to-the-mean-why-linear-models-shrink-outliers">7. Regression to the Mean &amp; Why Linear Models Shrink Outliers</h3>
+<ul><li>Notice <strong>B Sai Sudharsan</strong> is predicted <strong>547.4</strong> even though he scored <strong>722</strong> in 2026 and <strong>759</strong> in 2025! Why does the model predict <em>less</em> than 700 for every top player?</li><li><strong>Think of batting like coin flips + skill:</strong> To win the Orange Cap with 750+ runs, a player needs <strong>elite skill AND great luck</strong> (staying healthy all 16 games, dropped catches, flat pitches, winning tosses, deep playoff run). Next year, their <strong>skill</strong> carries over — their <strong>extraordinary luck</strong> usually resets closer to average. Statistically, the single best <em>average</em> guess (minimizing squared error) pulls extreme highs slightly down and extreme lows slightly up. That&#x27;s why we show the <strong>±134 RMSE band (<code>413–681</code>)</strong> — the actual winner <em>can</em> certainly hit 700+ again!</li></ul>
+<h3 id="8-choosing-the-right-evaluation-metrics-mae-mse-rmse-r-top-10-overlap-spearman-">8. Choosing the Right Evaluation Metrics (MAE, MSE, RMSE, R², Top-10 Overlap, Spearman ρ)</h3>
+<ul><li><strong>MAE (98.2 runs):</strong> Plain average miss — <em>&quot;typically off by ~98 runs.&quot;</em></li><li><strong>RMSE (134.0 runs):</strong> Like MAE, but punishes <em>huge</em> misses extra hard (because errors are squared first). The gap between <code>134</code> and <code>98</code> tells us big unexpected injuries/breakouts happen.</li><li><strong>R² (0.496):</strong> How much of next year&#x27;s run-total differences we explain compared to just guessing the league average (~198 runs) for everyone. In noisy human sports like T20 cricket, ~50% out-of-sample variance explained from <em>pre-season stats alone</em> is genuinely strong!</li><li><strong>Top-10 Overlap (5.0/10) &amp; Spearman ρ (0.741):</strong> Because our end goal is <strong>ranking</strong> Orange Cap contenders (not just predicting the #45 batter accurately), these ranking metrics verify the model actually puts the right stars near the top.</li></ul>
+<hr>
+<h2 id="9-the-computer-science-data-engineering-nuances-explained-simply" class="section-heading">9. The Computer Science &amp; Data Engineering Nuances — Explained Simply</h2>
+<p>Behind the statistics sits clean, defensive software engineering:</p>
+<h3 id="1-audit-first-code-second-defensive-schema-inspection">1. Audit First, Code Second (Defensive Schema Inspection)</h3>
+<p>Before writing a single line of modeling code, <code>01_inspect_data.py</code> checked shapes, data types, missing values, primary-key uniqueness, foreign-key matching between <code>matches.csv</code> and <code>deliveries.csv</code>, and column names. That caught <strong>two critical surprises immediately</strong>:</p>
+<ul><li>The run column is named <code>batsman_run</code> (singular), not <code>batsman_runs</code> or <code>batter_runs</code>.</li><li><strong>Wicket/dismissal columns do not exist at all</strong> in <code>deliveries.csv</code>. Instead of guessing or downloading sketchy data silently, we explicitly documented the gap and built honest ball-by-ball substitutes (<code>runs_per_inn</code>, <code>avg_balls_per_inn</code>).</li></ul>
+<h3 id="2-domain-exact-data-cleaning-rules">2. Domain-Exact Data Cleaning Rules</h3>
+<p>Raw logs can easily lie if you sum blindly. Our shared module (<code>src/cricket_utils.py</code>) encodes official cricket scoring rules:</p>
+<ul><li><strong>Super overs excluded:</strong> Filtered out <code>175</code> deliveries (<code>is_super_over == True</code> or <code>innings &gt; 2</code>), matching official Orange Cap rules.</li><li><strong>Balls faced rule:</strong> Wides (<code>wide_runs &gt; 0</code>) do <strong>not</strong> count as balls faced by the batter; no-balls <strong>do</strong> count! (Verified <code>0</code> cases of <code>batsman_run &gt; 0</code> on a wide.)</li><li><strong>Overthrow boundary rule:</strong> Separated <code>29</code> deliveries where batters scored 4 or 6 via overthrows/running (<code>non_boundary == True</code>) from genuine boundary 4s and 6s.</li></ul>
+<h3 id="3-entity-resolution-canonicalizing-historical-franchise-names">3. Entity Resolution (Canonicalizing Historical Franchise Names)</h3>
+<p>Franchises rebranded over 19 years (<code>Delhi Daredevils → Delhi Capitals</code>, <code>Kings XI Punjab → Punjab Kings</code>, <code>Royal Challengers Bangalore → Royal Challengers Bengaluru</code>, <code>Rising Pune Supergiants → Rising Pune Supergiant</code>, <code>Deccan Chargers → Sunrisers Hyderabad</code>). Mapping them in one central dictionary (<code>TEAM_NAME_MAP</code>) stops the dataset from artificially splitting a single franchise into two separate teams.</p>
+<h3 id="4-reconstructing-batting-entry-position-from-raw-event-streams">4. Reconstructing Batting Entry Position from Raw Event Streams</h3>
+<p><code>deliveries.csv</code> never gives a <code>batting_position</code> column! So we engineered an algorithm directly from the chronological ball-by-ball event stream:</p>
+<ol><li>Sort every delivery by <code>(match_id, innings, over_no, ball_no)</code>.</li><li>Assign a sequential counter (<code>seq = 0, 1, 2, ...</code>) inside each innings.</li><li>Take the <strong>first appearance</strong> of each player as striker (<code>batter</code>) <strong>and</strong> as <code>non_striker</code> (<code>outer join</code> + <code>min</code> — crucial so a non-striker opener who watches balls isn&#x27;t mistakenly placed at #3!).</li><li>Break the exact <code>seq = 0</code> tie between the two openers deterministically (<code>striker → #1</code>, <code>non_striker → #2</code>), then assign cumulative ranks <code>1..11</code>.</li></ol>
+<p>This single reconstructed feature turned out to be the <strong>#2 most influential driver in the entire model</strong>!</p>
+<h3 id="5-modular-deterministic-pipeline-architecture">5. Modular, Deterministic Pipeline Architecture</h3>
+<ul><li><strong>Single Source of Truth:</strong> Shared logic lives in <code>src/config.py</code> and <code>src/cricket_utils.py</code> so EDA, validation, and 2027 prediction can never drift apart on definitions.</li><li><strong>Orchestration:</strong> <code>run_all.py</code> runs <code>01_inspect_data.py → 02_eda_analysis.py → 03_train_validate.py → 04_predict_2027.py</code> via <code>subprocess</code>, failing fast if any stage errors and reporting per-stage runtime.</li><li><strong>100% Deterministic:</strong> Ordinary Least Squares (<code>LinearRegression</code>) has an exact closed-form mathematical solution (no random seeds to fluctuate across runs), and <code>.venv</code> pins all library versions cleanly.</li><li><strong>Environment Robustness:</strong> Sets <code>MPLCONFIGDIR</code> to a local writable <code>.mplconfig</code> folder so chart rendering never fails on restricted user-home permissions.</li><li><strong>Dynamic Report Generation:</strong> <code>REPORT.md</code> is generated programmatically straight from computed DataFrames so numbers in prose never go stale relative to CSVs.</li></ul>
+<hr>
+<h2 id="10-honest-limitations-what-could-beat-our-prediction" class="section-heading">10. Honest Limitations &amp; What Could Beat Our Prediction</h2>
+<ol><li><strong>No Dismissal Data:</strong> Official batting average, not-outs, and dismissal frequency are missing from <code>deliveries.csv</code> and could sharpen predictions slightly if added later.</li><li><strong>Injuries &amp; Availability:</strong> The model assumes every eligible player stays fit for a full 2027 season. A single hamstring strain or skipped series can knock 200+ runs off a prediction.</li><li><strong>Playoff Bonus Matches:</strong> Teams reaching Qualifier 2 or the Final give their openers <strong>16–17 innings</strong> instead of <strong>14</strong> — worth roughly <strong>+60–100 extra runs</strong> right in the Orange Cap race!</li><li><strong>Batting-Order &amp; Role Shifts:</strong> Trades and auction buys (like <code>SV Samson</code> at CSK, <code>RR Pant</code> returning to DC, or <code>HH Pandya</code> moving to PBKS) can move players up or down the order.</li><li><strong>Unpredictable Breakout Stars:</strong> As 2022 (<code>JC Buttler</code>) and 2026 (<code>V Suryavanshi</code>) proved, a youngster or reinvented star can smash linear expectations by 200–300 runs.</li><li><strong>Minimum History Filter:</strong> Requiring <code>prev_innings &gt;= 3</code> in 2026 excludes brand-new IPL 2027 debutants or players who missed all of 2026 through injury.</li></ol>
+<hr>
+<h2 id="11-plain-english-glossary" class="section-heading">11. Plain-English Glossary</h2>
+<div class="table-wrap"><table class="data-table"><thead><tr><th style="text-align:left">Term</th><th style="text-align:left">What It Actually Means</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Multiple Linear Regression (MLR)</strong></td><td style="text-align:left">A transparent formula that adds up weighted clues (like last year&#x27;s runs, batting position, and 3-year average) to estimate a number.</td></tr><tr><td style="text-align:left"><strong>Feature</strong></td><td style="text-align:left">One measurable input clue fed into the model (e.g., <code>prev_bat_pos</code>).</td></tr><tr><td style="text-align:left"><strong>Target Variable</strong></td><td style="text-align:left">The answer we want to predict (<code>Total Runs Scored in a Season</code>).</td></tr><tr><td style="text-align:left"><strong>Data Leakage</strong></td><td style="text-align:left">Accidentally cheating by letting future information sneak into the clues used to predict that same season.</td></tr><tr><td style="text-align:left"><strong>Walk-Forward Validation</strong></td><td style="text-align:left">Testing the model fairly across past years one by one, always pretending you don&#x27;t know the future.</td></tr><tr><td style="text-align:left"><strong>MAE (Mean Absolute Error)</strong></td><td style="text-align:left">The typical miss, in runs — e.g., <code>MAE = 98.2</code> means predictions are off by ~98 runs on average.</td></tr><tr><td style="text-align:left"><strong>RMSE (Root Mean Squared Error)</strong></td><td style="text-align:left">Like MAE, except big misses count extra heavily (captures surprise injuries and explosions).</td></tr><tr><td style="text-align:left"><strong>R² (R-Squared)</strong></td><td style="text-align:left">Fraction of the differences between players&#x27; real totals that our model successfully explains (<code>0%</code> = useless, <code>100%</code> = crystal ball; <code>49.6%</code> is strong for T20 cricket).</td></tr><tr><td style="text-align:left"><strong>Spearman ρ</strong></td><td style="text-align:left">A score from <code>−1</code> to <code>+1</code> measuring whether the model gets the <em>ranking order</em> of players right (<code>0.741</code> is strong!).</td></tr><tr><td style="text-align:left"><strong>Multicollinearity / VIF</strong></td><td style="text-align:left">When two input clues measure nearly the same thing, making the model&#x27;s weights shaky. Low VIF (<code>&lt;5–10</code>) means clean, distinct clues.</td></tr><tr><td style="text-align:left"><strong>Overfitting</strong></td><td style="text-align:left">Memorizing past quirks instead of learning real patterns — hurts accuracy on new seasons.</td></tr><tr><td style="text-align:left"><strong>Regression to the Mean</strong></td><td style="text-align:left">Extreme highs (or lows) naturally tend to drift somewhat back toward typical performance the next year.</td></tr><tr><td style="text-align:left"><strong>Suppression Effect</strong></td><td style="text-align:left">When a clue looks positive alone (<code>boundary %</code>), yet flips negative once you hold speed and batting position equal because it reveals <em>risk/variance</em>.</td></tr></tbody></table></div>
+<hr>
+<p><em>Want to explore the underlying data or reproduce everything?</em></p>
+<ul><li><strong>Auto-generated summary:</strong> <a href="REPORT.md">REPORT.md</a></li><li><strong>All CSV outputs:</strong> <code>outputs/tables/</code></li><li><strong>All 10 charts:</strong> <code>outputs/charts/</code></li><li><strong>Re-run everything:</strong> <code>.\.venv\Scripts\python.exe run_all.py</code></li></ul></body></html>
