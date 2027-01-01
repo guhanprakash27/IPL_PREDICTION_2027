@@ -1,0 +1,31 @@
+{
+  "total_seasons": 19,
+  "unique_players": 15,
+  "repeated_winners": [
+    "Andre Russell",
+    "Shane Watson",
+    "Sunil Narine"
+  ],
+  "ref_rpo": 8.375,
+  "primary_weights": {
+    "batting": 0.35,
+    "bowling": 0.35,
+    "dominance": 0.15,
+    "team": 0.1,
+    "fielding": 0.05
+  },
+  "greatest_season": {
+    "season": 2011,
+    "player": "Chris Gayle",
+    "team": "Royal Challengers Bangalore",
+    "composite_score": 67.46,
+    "margin_over_second": 6.61,
+    "runner_up": "Sunil Narine (2024)"
+  },
+  "top_unique_player_cumulative": {
+    "player": "Sunil Narine",
+    "titles": 3,
+    "seasons": "2012, 2018, 2024",
+    "cumulative_score": 154.82
+  }
+}

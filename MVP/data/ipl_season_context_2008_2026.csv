@@ -1,0 +1,20 @@
+season,season_avg_rpo,season_avg_innings_score,orange_cap_player,orange_cap_runs,purple_cap_player,purple_cap_wkts,num_teams,impact_player_era,mvp_era,season_avg_sr
+2008,7.7,155,Shaun Marsh,616,Sohail Tanvir,22,8,False,Pre-Points (2008-2012),128.33
+2009,7.46,150,Matthew Hayden,572,RP Singh,23,8,False,Pre-Points (2008-2012),124.33
+2010,7.95,160,Sachin Tendulkar,618,Pragyan Ojha,21,8,False,Pre-Points (2008-2012),132.5
+2011,7.75,155,Chris Gayle,608,Lasith Malinga,28,10,False,Pre-Points (2008-2012),129.17
+2012,7.82,156,Chris Gayle,733,Morne Morkel,25,9,False,Pre-Points (2008-2012),130.33
+2013,7.68,148,Michael Hussey,733,Dwayne Bravo,32,9,False,Standard MVP (2013-2025),128.0
+2014,7.85,157,Robin Uthappa,660,Mohit Sharma,23,8,False,Standard MVP (2013-2025),130.83
+2015,8.1,162,David Warner,562,Dwayne Bravo,26,8,False,Standard MVP (2013-2025),135.0
+2016,8.25,165,Virat Kohli,973,Bhuvneshwar Kumar,23,8,False,Standard MVP (2013-2025),137.5
+2017,8.2,164,David Warner,641,Bhuvneshwar Kumar,26,8,False,Standard MVP (2013-2025),136.67
+2018,8.65,173,Kane Williamson,735,Andrew Tye,24,8,False,Standard MVP (2013-2025),144.17
+2019,8.55,171,David Warner,692,Imran Tahir,26,8,False,Standard MVP (2013-2025),142.5
+2020,8.15,163,KL Rahul,670,Kagiso Rabada,30,8,False,Standard MVP (2013-2025),135.83
+2021,8.14,163,Ruturaj Gaikwad,635,Harshal Patel,32,8,False,Standard MVP (2013-2025),135.67
+2022,8.54,171,Jos Buttler,863,Yuzvendra Chahal,27,10,False,Standard MVP (2013-2025),142.33
+2023,8.99,181,Shubman Gill,890,Mohammed Shami,28,10,True,Standard MVP (2013-2025),149.83
+2024,9.67,184,Virat Kohli,741,Harshal Patel,24,10,True,Standard MVP (2013-2025),161.17
+2025,9.8,186,Sai Sudharsan,759,Prasidh Krishna,25,10,True,Standard MVP (2013-2025),163.33
+2026,9.87,188,Vaibhav Sooryavanshi,776,Kagiso Rabada,29,10,True,Milestone-Bonus MVP (2026),164.5

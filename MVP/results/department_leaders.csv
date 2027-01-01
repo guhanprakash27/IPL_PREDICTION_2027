@@ -1,0 +1,13 @@
+category,season,player,team,value,metric
+Overall Composite (Primary),2011,Chris Gayle,RCB,67.46,composite_score
+Greatest Batting Season (Model),2011,Chris Gayle,RCB,92.09,batting_score
+Most Runs in a Season,2016,Virat Kohli,RCB,973.0,runs
+Highest Batting Strike Rate,2026,Vaibhav Sooryavanshi,RR,237.31,strike_rate
+Greatest Bowling Season (Model),2012,Sunil Narine,KKR,83.04,bowling_score
+Most Wickets in a Season,2021,Harshal Patel,RCB,32.0,wickets
+Best Bowling Economy (>=10 ov),2012,Sunil Narine,KKR,5.49,economy
+Best All-Round Balance (GeoMean),2011,Chris Gayle,RCB,55.22,all_round_index
+Most Value Runs Added / Match,2011,Chris Gayle,RCB,19.28,total_value_runs_pm
+Highest Season Dominance,2011,Chris Gayle,RCB,99.33,dominance_score
+Highest Fielding Dismissals,2009,Adam Gilchrist,DC,18.0,total_fielding_dismissals
+Highest Standard-Era MVP Pts (2013-25),2024,Sunil Narine,KKR,450.0,official_mvp_points
