@@ -1,0 +1,51 @@
+{
+  "model_used": "Ridge Regression",
+  "eligible_bowlers_count": 90,
+  "excluded_count": 1,
+  "rmse_band": 5.997345726355703,
+  "mae_avg_miss": 4.687652155043218,
+  "winner": {
+    "bowler": "B Kumar",
+    "team": "Royal Challengers Bengaluru",
+    "abbr": "RCB",
+    "pred": 15.21,
+    "range": "9.2\u201321.2",
+    "prev_wkts": 28,
+    "avg_3y": 18.7,
+    "econ": 7.95,
+    "sr": 13.5
+  },
+  "second": {
+    "bowler": "JC Archer",
+    "team": "Rajasthan Royals",
+    "abbr": "RR",
+    "pred": 14.9,
+    "gap_to_1": 0.31
+  },
+  "third": {
+    "bowler": "Mohammed Siraj",
+    "team": "Gujarat Titans",
+    "abbr": "GT",
+    "pred": 14.6,
+    "gap_to_1": 0.61
+  },
+  "surprise": {
+    "bowler": "JJ Bumrah",
+    "team": "Mumbai Indians",
+    "abbr": "MI",
+    "rank_2027": 15,
+    "rank_2026": 65,
+    "pred": 11.28,
+    "prev_wkts": 4
+  },
+  "most_consistent": {
+    "bowler": "SP Narine",
+    "team": "Kolkata Knight Riders",
+    "abbr": "KKR",
+    "rank_2027": 8,
+    "pred": 12.84,
+    "mean_wkts_22_26": 12.8,
+    "cv_22_26": 0.25,
+    "seasons_count": 5
+  }
+}

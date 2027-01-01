@@ -1,0 +1,17 @@
+{
+  "raw_rows": 295732,
+  "dropped_all_null_cols": [
+    "power_surge_start"
+  ],
+  "super_over_rows_excluded": 175,
+  "full_duplicates_removed": 0,
+  "clean_regular_deliveries": 295557,
+  "valid_ball_vs_legal_ball_diffs": 0,
+  "bowler_innings_rows": 14700,
+  "bowler_season_rows": 2201,
+  "seasons_count": 19,
+  "total_maidens_computed": 361,
+  "total_bowler_wickets": 13460,
+  "total_wides": 9871,
+  "total_noballs": 1221
+}

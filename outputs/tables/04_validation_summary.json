@@ -1,0 +1,59 @@
+{
+  "best_model_name": "Ridge Regression",
+  "selected_features": [
+    "prev_balls",
+    "prev_wkts_per_inn",
+    "prev_econ",
+    "prev_dot_pct",
+    "recent_avg_wkts_3y",
+    "env_league_econ"
+  ],
+  "n_features": 6,
+  "has_xgboost": true,
+  "eval_years_full": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "eval_years_recent": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "full_metrics": {
+    "mae": 4.687652155043218,
+    "rmse": 5.997345726355703,
+    "r2": 0.22493696398043161,
+    "spearman_rho": 0.4964571258355313,
+    "avg_top10_overlap": 4.375,
+    "avg_winner_rank": 24.0
+  },
+  "recent_metrics": {
+    "mae": 4.578848526640217,
+    "rmse": 5.826840918617247,
+    "r2": 0.2496782906948417,
+    "spearman_rho": 0.5127841675559109,
+    "avg_top10_overlap": 4.4
+  },
+  "fixed_split_best": {
+    "model": "Ridge Regression",
+    "n_train": 845,
+    "n_test": 279,
+    "mae": 4.626723910330719,
+    "rmse": 5.8651085705116435,
+    "r2": 0.2188992835229795,
+    "spearman_rho": 0.4825165393094642
+  },
+  "baseline_full_rmse": 6.193036249834431,
+  "baseline_full_mae": 4.8757791874375,
+  "baseline_full_top10": 4.0,
+  "baseline_full_r2": 0.17353189289886317,
+  "baseline_full_spearman": 0.4410681796701403
+}

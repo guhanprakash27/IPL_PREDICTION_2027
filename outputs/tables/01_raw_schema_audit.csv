@@ -1,0 +1,65 @@
+column,dtype,non_null,null_count,null_pct,unique_values,sample_values
+match_id,int64,295732,0,0.0,1243,335982 | 335983 | 335984
+date,str,295732,0,0.0,947,2008-04-18 | 2008-04-19 | 2008-04-20
+match_type,str,295732,0,0.0,1,T20
+event_name,str,295732,0,0.0,1,Indian Premier League
+innings,int64,295732,0,0.0,6,1 | 2 | 3
+batting_team,str,295732,0,0.0,19,Kolkata Knight Riders | Royal Challengers Bangalore | Chennai Super Kings
+bowling_team,str,295732,0,0.0,19,Royal Challengers Bangalore | Kolkata Knight Riders | Kings XI Punjab
+over,int64,295732,0,0.0,20,0 | 1 | 2
+ball,int64,295732,0,0.0,7,1 | 2 | 3
+ball_no,float64,295732,0,0.0,123,0.1 | 0.2 | 0.3
+batter,str,295732,0,0.0,738,SC Ganguly | BB McCullum | RT Ponting
+bat_pos,int64,295732,0,0.0,11,1 | 2 | 3
+runs_batter,int64,295732,0,0.0,7,0 | 4 | 6
+balls_faced,int64,295732,0,0.0,2,1 | 0
+bowler,str,295732,0,0.0,577,P Kumar | Z Khan | AA Noffke
+valid_ball,int64,295732,0,0.0,2,1 | 0
+runs_extras,int64,295732,0,0.0,7,1 | 0 | 5
+runs_total,int64,295732,0,0.0,8,1 | 0 | 4
+runs_bowler,int64,295732,0,0.0,8,0 | 1 | 4
+runs_not_boundary,bool,295732,0,0.0,2,False | True
+extra_type,str,16227,279505,94.513,8,legbyes | wides | byes
+non_striker,str,295732,0,0.0,727,BB McCullum | SC Ganguly | RT Ponting
+non_striker_pos,int64,295732,0,0.0,11,2 | 1 | 3
+wicket_kind,str,14705,281027,95.028,10,caught | bowled | run out
+player_out,str,14705,281027,95.028,686,SC Ganguly | RT Ponting | DJ Hussey
+fielders,str,10721,285011,96.375,1150,JH Kallis | P Kumar | CL White
+runs_target,float64,142303,153429,51.881,184,223.0 | 241.0 | 130.0
+review_batter,str,990,294742,99.665,221,E Lewis | MS Dhoni | SS Iyer
+team_reviewed,str,990,294742,99.665,13,Mumbai Indians | Kings XI Punjab | Royal Challengers Bangalore
+review_decision,str,990,294742,99.665,2,struck down | upheld
+umpire,str,990,294742,99.665,53,CB Gaffaney | RJ Tucker | C Shamshuddin
+umpires_call,bool,295732,0,0.0,2,False | True
+player_of_match,str,295732,0,0.0,322,BB McCullum | MEK Hussey | MF Maharoof
+match_won_by,str,295732,0,0.0,20,Kolkata Knight Riders | Chennai Super Kings | Delhi Daredevils
+win_outcome,str,290752,4980,1.684,114,140 runs | 33 runs | 9 wickets
+toss_winner,str,295732,0,0.0,19,Royal Challengers Bangalore | Chennai Super Kings | Rajasthan Royals
+toss_decision,str,295732,0,0.0,2,field | bat
+venue,str,295732,0,0.0,60,"M Chinnaswamy Stadium | Punjab Cricket Association Stadium, Mohali | Feroz Shah Kotla"
+city,str,295732,0,0.0,38,Bangalore | Chandigarh | Delhi
+day,int64,295732,0,0.0,31,18 | 19 | 20
+month,int64,295732,0,0.0,7,4 | 5 | 6
+year,int64,295732,0,0.0,19,2008 | 2009 | 2010
+season,str,295732,0,0.0,19,2007/08 | 2009 | 2009/10
+gender,str,295732,0,0.0,1,male
+team_type,str,295732,0,0.0,1,club
+superover_winner,str,4152,291580,98.596,7,Rajasthan Royals | Kings XI Punjab | Sunrisers Hyderabad
+result_type,str,4980,290752,98.316,2,tie | no result
+method,str,4131,291601,98.603,1,D/L
+balls_per_over,int64,295732,0,0.0,1,6
+overs,int64,295732,0,0.0,1,20
+event_match_no,str,295732,0,0.0,73,1 | 2 | 3
+stage,str,295732,0,0.0,8,Unknown | Semi Final | Final
+match_number,str,295732,0,0.0,1,Unknown
+team_runs,int64,295732,0,0.0,283,1 | 2 | 3
+team_balls,int64,295732,0,0.0,122,1 | 2 | 3
+team_wicket,int64,295732,0,0.0,11,0 | 1 | 2
+new_batter,str,14163,281569,95.211,697,RT Ponting | DJ Hussey | Mohammad Hafeez
+power_surge_start,float64,0,295732,100.0,0,
+batter_runs,int64,295732,0,0.0,164,0 | 4 | 8
+batter_balls,int64,295732,0,0.0,74,1 | 2 | 3
+bowler_wicket,int64,295732,0,0.0,2,0 | 1
+batting_partners,str,295732,0,0.0,5411,BB McCullum|SC Ganguly | BB McCullum|RT Ponting | BB McCullum|DJ Hussey
+striker_out,int64,295732,0,0.0,2,0 | 1
+next_batter,str,14163,281569,95.211,697,RT Ponting | DJ Hussey | Mohammad Hafeez

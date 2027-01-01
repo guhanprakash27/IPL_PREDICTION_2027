@@ -1,0 +1,237 @@
+{
+  "rows": 295732,
+  "columns": 64,
+  "matches": 1243,
+  "date_min": "2008-04-18",
+  "date_max": "2026-05-31",
+  "years": [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "missing_years": [],
+  "unique_batters": 738,
+  "unique_bowlers": 577,
+  "zero_null_columns": 48,
+  "all_null_columns": [
+    "power_surge_start"
+  ],
+  "full_duplicate_rows": 0,
+  "key_duplicate_rows": 11075,
+  "key_cols_checked": [
+    "match_id",
+    "innings",
+    "over",
+    "ball",
+    "ball_no"
+  ],
+  "innings_distribution": {
+    "1": 153254,
+    "2": 142303,
+    "3": 86,
+    "4": 77,
+    "5": 8,
+    "6": 4
+  },
+  "super_over_rows": 175,
+  "super_over_matches": 16,
+  "match_types": {
+    "T20": 295732
+  },
+  "stages": {
+    "Unknown": 278044,
+    "Final": 4571,
+    "Qualifier 2": 3877,
+    "Qualifier 1": 3802,
+    "Eliminator": 3097,
+    "Semi Final": 1409,
+    "Elimination Final": 734,
+    "3rd Place Play-Off": 198
+  },
+  "extra_types": {
+    "nan": 279505,
+    "wides": 9875,
+    "legbyes": 4394,
+    "noballs": 1199,
+    "byes": 730,
+    "byes, noballs": 15,
+    "legbyes, noballs": 12,
+    "penalty": 1,
+    "penalty, wides": 1
+  },
+  "wicket_kinds": {
+    "nan": 281027,
+    "caught": 9321,
+    "bowled": 2460,
+    "run out": 1194,
+    "lbw": 883,
+    "caught and bowled": 410,
+    "stumped": 388,
+    "hit wicket": 20,
+    "retired hurt": 19,
+    "retired out": 6,
+    "obstructing the field": 4
+  },
+  "raw_teams": [
+    "Chennai Super Kings",
+    "Deccan Chargers",
+    "Delhi Capitals",
+    "Delhi Daredevils",
+    "Gujarat Lions",
+    "Gujarat Titans",
+    "Kings XI Punjab",
+    "Kochi Tuskers Kerala",
+    "Kolkata Knight Riders",
+    "Lucknow Super Giants",
+    "Mumbai Indians",
+    "Pune Warriors",
+    "Punjab Kings",
+    "Rajasthan Royals",
+    "Rising Pune Supergiant",
+    "Rising Pune Supergiants",
+    "Royal Challengers Bangalore",
+    "Royal Challengers Bengaluru",
+    "Sunrisers Hyderabad"
+  ],
+  "unmapped_teams": [],
+  "bowler_wicket_vs_kind_mismatches": 6,
+  "mismatch_breakdown": [
+    {
+      "wicket_kind": "retired out",
+      "bowler_wicket": 1,
+      "count": 6
+    }
+  ],
+  "regular_runs_bowler_sum": 394281,
+  "regular_runs_total_sum": 401423,
+  "regular_valid_ball_sum": 284465,
+  "wide_rows": 9871,
+  "wide_marked_valid": 0,
+  "noball_rows": 1221,
+  "noball_marked_valid": 0,
+  "non_boundary_4_or_6_rows": 29,
+  "bowler_whitespace_issues": [],
+  "bowler_case_duplicates": {},
+  "potential_bowler_name_variants_count": 23,
+  "potential_bowler_name_variants_sample": {
+    "a_singh": [
+      "A Singh",
+      "Abhinandan Singh",
+      "Akash Singh",
+      "Anureet Singh",
+      "Arshdeep Singh"
+    ],
+    "a_sharma": [
+      "Abhishek Sharma",
+      "Ankit Sharma",
+      "Ashok Sharma"
+    ],
+    "a_khan": [
+      "Aman Hakim Khan",
+      "Arshad Khan",
+      "Avesh Khan"
+    ],
+    "b_mendis": [
+      "BAW Mendis",
+      "BMAJ Mendis"
+    ],
+    "b_sharma": [
+      "Bipul Sharma",
+      "Brijesh Sharma"
+    ],
+    "c_green": [
+      "C Green",
+      "CJ Green"
+    ],
+    "g_singh": [
+      "Gagandeep Singh",
+      "Gurjapneet Singh",
+      "Gurkeerat Singh"
+    ],
+    "h_singh": [
+      "Harbhajan Singh",
+      "Harmeet Singh"
+    ],
+    "k_yadav": [
+      "K Yadav",
+      "Kuldeep Yadav"
+    ],
+    "m_khan": [
+      "M Shahrukh Khan",
+      "Mohsin Khan",
+      "Musheer Khan"
+    ],
+    "m_kumar": [
+      "Monu Kumar",
+      "Mukesh Kumar"
+    ],
+    "m_rahman": [
+      "Mujeeb Ur Rahman",
+      "Mustafizur Rahman"
+    ],
+    "n_saini": [
+      "NA Saini",
+      "Navdeep Saini"
+    ],
+    "p_kumar": [
+      "P Kumar",
+      "PM Sarvesh Kumar"
+    ],
+    "r_sharma": [
+      "R Sharma",
+      "RG Sharma",
+      "Raghu Sharma"
+    ],
+    "r_singh": [
+      "RP Singh",
+      "Ramandeep Singh"
+    ],
+    "s_sharma": [
+      "Sandeep Sharma",
+      "Shivam Sharma",
+      "Suyash Sharma"
+    ],
+    "s_ahmed": [
+      "Shahbaz Ahmed",
+      "Shoaib Ahmed"
+    ],
+    "s_singh": [
+      "Shashank Singh",
+      "Simarjeet Singh",
+      "Swapnil Singh"
+    ],
+    "s_kumar": [
+      "Shivang Kumar",
+      "Sumit Kumar"
+    ]
+  },
+  "has_over_phase_support": true,
+  "has_balls_per_over_variation": {
+    "6": 295732
+  },
+  "has_method_col": {
+    "nan": 291601,
+    "D/L": 4131
+  },
+  "missing_fields_note": [
+    "No explicit player age, injury history, or bowling speed/pace-vs-spin classification column.",
+    "No explicit pre-computed maidens column (computed directly from ball-by-ball overs!).",
+    "No explicit IPL 2027 squad/retention/auction column (sourced externally from verified Dec 2026 mini-auction reports where accessible)."
+  ]
+}
